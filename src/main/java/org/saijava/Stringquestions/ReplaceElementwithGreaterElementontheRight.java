@@ -216,6 +216,7 @@ public class ReplaceElementwithGreaterElementontheRight {
             for(int ele=a.length-1,max=-1;ele>=0;ele--)
             {
                 max= Math.max(a[ele],a[ele]=max);
+                Math.pow(2,31);
             }
             return 0;
         }

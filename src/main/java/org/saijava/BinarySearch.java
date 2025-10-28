@@ -161,7 +161,7 @@ public class BinarySearch {
     //Below code will pass 176 test case out of 196 in leet code.
 //    public static int search(int[] nums, int target)
 //    {
-//        int low=0,high=nums.length-1,mid=(low+high)/2;
+//        int low=0,high=nums.length-1,mid=
 //        int flag = 0;
 //        while(((low >=0)&&(high<nums.length)) || (low==high)|| !(low>high))
 //        {

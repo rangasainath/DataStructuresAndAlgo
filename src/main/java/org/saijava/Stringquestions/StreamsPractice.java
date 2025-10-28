@@ -34,12 +34,30 @@ public class StreamsPractice
 //            generateTenRandomNumbersUsingStreamsAndMathClass();
 //            partitionListInto2GroupsBasedOnPredicate();
 //              groupStringsBasedOnLength();
-            createLetterCounterFromString();
+//            createLetterCounterFromString();
+            usecomparable();
         }
 
 
 
-
+        public static  void usecomparable()
+        {
+            List<List<Integer>> ls = new ArrayList<List<Integer>>();
+            List<Integer> list = new ArrayList<Integer>();
+            list.add(3);
+            list.add(4);
+            list.add(5);
+            List<Integer> list2 = new ArrayList<Integer>();
+            list2.add(4);
+            list2.add(5);
+            list2.add(6);
+            list2.add(7);
+            ls.add(list2);
+            ls.add(list);
+            System.out.println(ls);
+            ls.sort((a,b)->a.size()-b.size());
+            System.out.println(ls);
+        }
         public static void squareListOfNumbersUsingStream()       {
             List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5);
 
@@ -85,9 +103,11 @@ public class StreamsPractice
             List<Integer> numbers = Arrays.asList(1, 2, 3, 4, 5, 6, 7, 8, 9, 10);
 //            Comparator extComparator;
             int currsum=0;
+
              numbers.stream().mapToInt(x->x).sum();
              numbers.stream().reduce(0,(a,b)->a+b);
              numbers.stream().reduce(Integer::sum);
+//             numbers.sort();
             // print the sum of integers for the given numbers
             // use stream functions to achieve it.
         }
@@ -367,9 +387,6 @@ public class StreamsPractice
 //           });
            System.out.println(map);
         }
-
-
-
 
 }
 

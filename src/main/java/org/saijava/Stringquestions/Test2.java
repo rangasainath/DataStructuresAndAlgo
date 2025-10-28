@@ -25,9 +25,13 @@ public class Test2
         }
 
 
-        // math functions
+        // search for factorial in math lib
+//       public void mathfunctions()
+//       {
+//           int mafun = Math.
+//       }
 
-
+    // math functions
         public static int findMinValueBetweenTwoIntegers()
         {
             int firstInteger = 10;
@@ -245,7 +249,7 @@ public class Test2
             String s = "This is a String consists of CAPITAL and small CAse letters";
 
 
-            List<Character> lowercaseChars = new ArrayList<>();
+            List<Character> lowercaseChars = new  ArrayList<Character>();
 
 
 
